@@ -1,0 +1,17 @@
+C:\Users\Nicat\Desktop\C#\To Do\bin\Debug\net8.0-windows\To Do.exe
+C:\Users\Nicat\Desktop\C#\To Do\bin\Debug\net8.0-windows\To Do.deps.json
+C:\Users\Nicat\Desktop\C#\To Do\bin\Debug\net8.0-windows\To Do.runtimeconfig.json
+C:\Users\Nicat\Desktop\C#\To Do\bin\Debug\net8.0-windows\To Do.dll
+C:\Users\Nicat\Desktop\C#\To Do\bin\Debug\net8.0-windows\To Do.pdb
+C:\Users\Nicat\Desktop\C#\To Do\obj\Debug\net8.0-windows\To_Do.Form1.resources
+C:\Users\Nicat\Desktop\C#\To Do\obj\Debug\net8.0-windows\To Do.csproj.GenerateResource.cache
+C:\Users\Nicat\Desktop\C#\To Do\obj\Debug\net8.0-windows\To Do.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Nicat\Desktop\C#\To Do\obj\Debug\net8.0-windows\To Do.AssemblyInfoInputs.cache
+C:\Users\Nicat\Desktop\C#\To Do\obj\Debug\net8.0-windows\To Do.AssemblyInfo.cs
+C:\Users\Nicat\Desktop\C#\To Do\obj\Debug\net8.0-windows\To Do.csproj.CoreCompileInputs.cache
+C:\Users\Nicat\Desktop\C#\To Do\obj\Debug\net8.0-windows\To Do.dll
+C:\Users\Nicat\Desktop\C#\To Do\obj\Debug\net8.0-windows\refint\To Do.dll
+C:\Users\Nicat\Desktop\C#\To Do\obj\Debug\net8.0-windows\To Do.pdb
+C:\Users\Nicat\Desktop\C#\To Do\obj\Debug\net8.0-windows\To Do.genruntimeconfig.cache
+C:\Users\Nicat\Desktop\C#\To Do\obj\Debug\net8.0-windows\ref\To Do.dll
+C:\Users\Nicat\Desktop\C#\To Do\obj\Debug\net8.0-windows\To_Do.Properties.Resources.resources
